@@ -6,7 +6,7 @@ This documentation is for the stable release of Orion Library.
 local OrionLib = loadstring(game:HttpGet(('https://raw.githubusercontent.com/rafaelqcc/Other-scripts/main/Orion/Orion.lua')))()
 ```
 
-Credits https://github.com/Seven7-lua
+Credits https://github.com/Seven7-lua part of the documentation and modifications
 
 ## Creating a Window
 ```lua
